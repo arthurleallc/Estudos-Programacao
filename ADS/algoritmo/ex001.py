@@ -1,0 +1,38 @@
+print("EXERCÍCIO 1")
+n1=int(input("Digite o primeiro número: "))
+n2=int(input("Digite o segundo número: "))
+print(f"A soma de {n1} + {n2} é {n1+n2}")
+print()
+
+print("EXERCÍCIO 2")
+n1=float(input("Digite o primeiro número: "))
+n2=float(input("Digite o segundo número: "))
+print(f"A multiplicação de {n1:.2f} e {n2:.2f} é {n1*n2:.2f}")
+print()
+
+print("EXERCÍCIO 3")
+n1=float(input("Digite o primeiro número: "))
+n2=float(input("Digite o segundo número: "))
+n3=float(input("Digite o terceiro número: "))
+print(f"A média de {n1:.2f}, {n2:.2f} e {n3:.2f} é {(n1+n2+n3)/3:.2f}")
+print()
+
+print("EXERCÍCIO 4")
+n1=int(input("Digite um número: "))
+print(f"O módulo (resto da divisão inteira) de {n1} é {n1%3}")
+print()
+
+print("EXERCÍCIO 5")
+n1=int(input("Digite um número: "))
+print(f"O cubo de {n1} é {n1**3}")
+print()
+
+print("EXERCÍCIO 6")
+n1=int(input("Digite um número: "))
+print(f"A raiz quadrada de {n1} é {n1**0.5:.2f}")
+print()
+
+print("EXERCÍCIO 7")
+n1=int(input("Digite um número: "))
+print(f"A raiz cúbica de {n1} é {n1**(1/3):.2f}")
+print()
