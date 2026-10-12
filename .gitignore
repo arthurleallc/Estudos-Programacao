@@ -1,0 +1,11 @@
+﻿# Ambientes virtuais
+.venv/
+**/.venv/
+
+# Configurações do PyCharm
+.idea/
+**/.idea/
+
+# Arquivos Python temporários
+__pycache__/
+*.py[cod]
