@@ -9,8 +9,7 @@ while True:
     sexo = input("Sexo: (M/F) ").strip().upper()[0]
 
     while sexo not in "MF":
-        sexo = input("Dados inválidos! Sexo: (M/F) ").upper()
-
+        sexo = input("Dados inválidos! Sexo: (M/F) ").strip().upper()[0]
     if idade >= 18:
         total18 += 1
 
